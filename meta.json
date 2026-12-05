@@ -1,0 +1,18 @@
+{
+  "total": 5681,
+  "bestDay": {
+    "count": 123,
+    "date": "2026-09-27"
+  },
+  "dailyAvg": 15.56,
+  "thresholds": [
+    3,
+    10,
+    26
+  ],
+  "commits": {
+    "commits_last_year": 3416,
+    "counted_at": "2026-09-01"
+  },
+  "renderedAt": "2026-12-05 07:38 UTC"
+}
